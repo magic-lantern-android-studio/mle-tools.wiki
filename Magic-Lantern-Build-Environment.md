@@ -1,0 +1,1 @@
+The build environment documentation for the Magic Lantern SDK can be found at the Magic Lantern project hosted at SourceForge. To build the SDK for the Android Platform, follow the instructions on the wiki page, [SDK Build Environment for Android Platform](https://sourceforge.net/p/wz-mle/mlewiki/SDK_Build_Environment_for_Android_Platform/).
